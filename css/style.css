@@ -247,6 +247,11 @@ body:has(.hero) .education {
     margin-bottom: 0.5rem;
 }
 
+.bio-content .bio-previous-projects,
+.bio-content .bio-skills {
+    margin-top: 1.5rem;
+}
+
 .bio-content h3 {
     margin-top: 2.5rem;
     color: var(--accent);
